@@ -837,6 +837,12 @@ const newspaperList = [
     newsDate: new Date('2026-11-01'),
     newsImageType: 'jpeg',
     newsImage: '/news/153-1.jpeg'
+  },
+  {
+    newsNumber: 154,
+    newsDate: new Date('2027-01-01'),
+    newsImageType: 'jpeg',
+    newsImage: '/news/154-1.jpeg'
   }
 ]
 
