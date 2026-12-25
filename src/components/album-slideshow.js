@@ -16,7 +16,7 @@ const getSlideTitle = slideData =>
 const getSlideDate = slideData => {
   const date = slideData.type === 'post' ? slideData.date : slideData.newsDate
   return date
-    ? date.toLocaleDateString('ko-KR', { year: 'numeric', month: 'long', day: 'numeric' })
+    ? date.toLocaleDateString('ko-KR', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })
     : ''
 }
 

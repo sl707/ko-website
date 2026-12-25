@@ -4,7 +4,7 @@ import OptimizedImage from './optimized-image'
 import * as styles from './post-block.module.css'
 
 const formatDate = date =>
-  date ? date.toLocaleDateString('ko-KR', { year: 'numeric', month: 'long', day: 'numeric' }) : ''
+  date ? date.toLocaleDateString('ko-KR', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' }) : ''
 
 const PostBlock = ({ post, news, front, view = 'grid' }) => {
   const href = news ? `/newspaper/${post.newsNumber}/` : `/post/${post.postId}/`
