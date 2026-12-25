@@ -9,7 +9,7 @@ const formatDate = date => {
   if (!date) return ''
   const parsed = toDate(date)
   if (Number.isNaN(parsed.getTime())) return ''
-  return parsed.toLocaleDateString('ko-KR', { year: 'numeric', month: 'long', day: 'numeric' })
+  return parsed.toLocaleDateString('ko-KR', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })
 }
 
 const toIsoDate = date => {

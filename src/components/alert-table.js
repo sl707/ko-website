@@ -10,6 +10,7 @@ const formatDate = (date, short) => {
     year: 'numeric',
     month: 'short',
     day: 'numeric',
+    timeZone: 'UTC',
   })
   return short ? formatted.replace(/^\d{4}\.\s*/, '') : formatted
 }
